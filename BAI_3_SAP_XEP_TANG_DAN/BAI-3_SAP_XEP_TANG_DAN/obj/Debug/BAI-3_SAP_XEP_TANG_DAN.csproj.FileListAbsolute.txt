@@ -1,0 +1,6 @@
+C:\Users\hungp\baitapcsharp\BAI-3_SAP_XEP_TANG_DAN\BAI-3_SAP_XEP_TANG_DAN\bin\Debug\BAI-3_SAP_XEP_TANG_DAN.exe.config
+C:\Users\hungp\baitapcsharp\BAI-3_SAP_XEP_TANG_DAN\BAI-3_SAP_XEP_TANG_DAN\bin\Debug\BAI-3_SAP_XEP_TANG_DAN.exe
+C:\Users\hungp\baitapcsharp\BAI-3_SAP_XEP_TANG_DAN\BAI-3_SAP_XEP_TANG_DAN\bin\Debug\BAI-3_SAP_XEP_TANG_DAN.pdb
+C:\Users\hungp\baitapcsharp\BAI-3_SAP_XEP_TANG_DAN\BAI-3_SAP_XEP_TANG_DAN\obj\Debug\BAI-3_SAP_XEP_TANG_DAN.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\BAI-3_SAP_XEP_TANG_DAN\BAI-3_SAP_XEP_TANG_DAN\obj\Debug\BAI-3_SAP_XEP_TANG_DAN.exe
+C:\Users\hungp\baitapcsharp\BAI-3_SAP_XEP_TANG_DAN\BAI-3_SAP_XEP_TANG_DAN\obj\Debug\BAI-3_SAP_XEP_TANG_DAN.pdb

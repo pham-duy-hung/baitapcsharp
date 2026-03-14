@@ -1,0 +1,6 @@
+C:\Users\hungp\baitapcsharp\BAI_6_DEM_SO_CHAN\BAI_6_DEM_SO_CHAN\bin\Debug\BAI_6_DEM_SO_CHAN.exe.config
+C:\Users\hungp\baitapcsharp\BAI_6_DEM_SO_CHAN\BAI_6_DEM_SO_CHAN\bin\Debug\BAI_6_DEM_SO_CHAN.exe
+C:\Users\hungp\baitapcsharp\BAI_6_DEM_SO_CHAN\BAI_6_DEM_SO_CHAN\bin\Debug\BAI_6_DEM_SO_CHAN.pdb
+C:\Users\hungp\baitapcsharp\BAI_6_DEM_SO_CHAN\BAI_6_DEM_SO_CHAN\obj\Debug\BAI_6_DEM_SO_CHAN.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\BAI_6_DEM_SO_CHAN\BAI_6_DEM_SO_CHAN\obj\Debug\BAI_6_DEM_SO_CHAN.exe
+C:\Users\hungp\baitapcsharp\BAI_6_DEM_SO_CHAN\BAI_6_DEM_SO_CHAN\obj\Debug\BAI_6_DEM_SO_CHAN.pdb

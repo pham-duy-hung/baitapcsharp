@@ -1,0 +1,6 @@
+C:\Users\hungp\baitapcsharp\PHAN_2_BAI_8-14_LINQ\PHAN_2_BAI_8-14_LINQ\bin\Debug\PHAN_2_BAI_8-14_LINQ.exe.config
+C:\Users\hungp\baitapcsharp\PHAN_2_BAI_8-14_LINQ\PHAN_2_BAI_8-14_LINQ\bin\Debug\PHAN_2_BAI_8-14_LINQ.exe
+C:\Users\hungp\baitapcsharp\PHAN_2_BAI_8-14_LINQ\PHAN_2_BAI_8-14_LINQ\bin\Debug\PHAN_2_BAI_8-14_LINQ.pdb
+C:\Users\hungp\baitapcsharp\PHAN_2_BAI_8-14_LINQ\PHAN_2_BAI_8-14_LINQ\obj\Debug\PHAN_2_BAI_8-14_LINQ.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\PHAN_2_BAI_8-14_LINQ\PHAN_2_BAI_8-14_LINQ\obj\Debug\PHAN_2_BAI_8-14_LINQ.exe
+C:\Users\hungp\baitapcsharp\PHAN_2_BAI_8-14_LINQ\PHAN_2_BAI_8-14_LINQ\obj\Debug\PHAN_2_BAI_8-14_LINQ.pdb

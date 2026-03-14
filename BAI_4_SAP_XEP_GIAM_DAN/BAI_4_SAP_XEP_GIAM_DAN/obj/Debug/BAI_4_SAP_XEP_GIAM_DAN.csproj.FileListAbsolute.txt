@@ -1,0 +1,6 @@
+C:\Users\hungp\baitapcsharp\BAI_4_SAP_XEP_GIAM_DAN\BAI_4_SAP_XEP_GIAM_DAN\bin\Debug\BAI_4_SAP_XEP_GIAM_DAN.exe.config
+C:\Users\hungp\baitapcsharp\BAI_4_SAP_XEP_GIAM_DAN\BAI_4_SAP_XEP_GIAM_DAN\bin\Debug\BAI_4_SAP_XEP_GIAM_DAN.exe
+C:\Users\hungp\baitapcsharp\BAI_4_SAP_XEP_GIAM_DAN\BAI_4_SAP_XEP_GIAM_DAN\bin\Debug\BAI_4_SAP_XEP_GIAM_DAN.pdb
+C:\Users\hungp\baitapcsharp\BAI_4_SAP_XEP_GIAM_DAN\BAI_4_SAP_XEP_GIAM_DAN\obj\Debug\BAI_4_SAP_XEP_GIAM_DAN.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\BAI_4_SAP_XEP_GIAM_DAN\BAI_4_SAP_XEP_GIAM_DAN\obj\Debug\BAI_4_SAP_XEP_GIAM_DAN.exe
+C:\Users\hungp\baitapcsharp\BAI_4_SAP_XEP_GIAM_DAN\BAI_4_SAP_XEP_GIAM_DAN\obj\Debug\BAI_4_SAP_XEP_GIAM_DAN.pdb

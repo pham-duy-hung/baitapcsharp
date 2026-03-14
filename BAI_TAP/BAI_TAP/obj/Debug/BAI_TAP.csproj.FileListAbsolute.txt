@@ -1,0 +1,6 @@
+C:\Users\hungp\baitapcsharp\BAI_TAP\BAI_TAP\bin\Debug\BAI_TAP.exe.config
+C:\Users\hungp\baitapcsharp\BAI_TAP\BAI_TAP\bin\Debug\BAI_TAP.exe
+C:\Users\hungp\baitapcsharp\BAI_TAP\BAI_TAP\bin\Debug\BAI_TAP.pdb
+C:\Users\hungp\baitapcsharp\BAI_TAP\BAI_TAP\obj\Debug\BAI_TAP.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\BAI_TAP\BAI_TAP\obj\Debug\BAI_TAP.exe
+C:\Users\hungp\baitapcsharp\BAI_TAP\BAI_TAP\obj\Debug\BAI_TAP.pdb

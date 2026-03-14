@@ -1,0 +1,6 @@
+C:\Users\hungp\baitapcsharp\BAI_5_BINH_PHUONG_CAC_SO\BAI_5_BINH_PHUONG_CAC_SO\bin\Debug\BAI_5_BINH_PHUONG_CAC_SO.exe.config
+C:\Users\hungp\baitapcsharp\BAI_5_BINH_PHUONG_CAC_SO\BAI_5_BINH_PHUONG_CAC_SO\bin\Debug\BAI_5_BINH_PHUONG_CAC_SO.exe
+C:\Users\hungp\baitapcsharp\BAI_5_BINH_PHUONG_CAC_SO\BAI_5_BINH_PHUONG_CAC_SO\bin\Debug\BAI_5_BINH_PHUONG_CAC_SO.pdb
+C:\Users\hungp\baitapcsharp\BAI_5_BINH_PHUONG_CAC_SO\BAI_5_BINH_PHUONG_CAC_SO\obj\Debug\BAI_5_BINH_PHUONG_CAC_SO.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\BAI_5_BINH_PHUONG_CAC_SO\BAI_5_BINH_PHUONG_CAC_SO\obj\Debug\BAI_5_BINH_PHUONG_CAC_SO.exe
+C:\Users\hungp\baitapcsharp\BAI_5_BINH_PHUONG_CAC_SO\BAI_5_BINH_PHUONG_CAC_SO\obj\Debug\BAI_5_BINH_PHUONG_CAC_SO.pdb

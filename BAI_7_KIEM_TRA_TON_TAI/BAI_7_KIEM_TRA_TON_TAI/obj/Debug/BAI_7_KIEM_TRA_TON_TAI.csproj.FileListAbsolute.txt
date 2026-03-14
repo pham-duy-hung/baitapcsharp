@@ -1,0 +1,6 @@
+C:\Users\hungp\baitapcsharp\BAI_7_KIEM_TRA_TON_TAI\BAI_7_KIEM_TRA_TON_TAI\bin\Debug\BAI_7_KIEM_TRA_TON_TAI.exe.config
+C:\Users\hungp\baitapcsharp\BAI_7_KIEM_TRA_TON_TAI\BAI_7_KIEM_TRA_TON_TAI\bin\Debug\BAI_7_KIEM_TRA_TON_TAI.exe
+C:\Users\hungp\baitapcsharp\BAI_7_KIEM_TRA_TON_TAI\BAI_7_KIEM_TRA_TON_TAI\bin\Debug\BAI_7_KIEM_TRA_TON_TAI.pdb
+C:\Users\hungp\baitapcsharp\BAI_7_KIEM_TRA_TON_TAI\BAI_7_KIEM_TRA_TON_TAI\obj\Debug\BAI_7_KIEM_TRA_TON_TAI.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\BAI_7_KIEM_TRA_TON_TAI\BAI_7_KIEM_TRA_TON_TAI\obj\Debug\BAI_7_KIEM_TRA_TON_TAI.exe
+C:\Users\hungp\baitapcsharp\BAI_7_KIEM_TRA_TON_TAI\BAI_7_KIEM_TRA_TON_TAI\obj\Debug\BAI_7_KIEM_TRA_TON_TAI.pdb

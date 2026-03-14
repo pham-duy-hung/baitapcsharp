@@ -1,0 +1,7 @@
+C:\Users\hungp\baitapcsharp\BAI-1_LOC_SO_CHAN\BAI-1_LOC_SO_CHAN\bin\Debug\BAI-1_LOC_SO_CHAN.exe.config
+C:\Users\hungp\baitapcsharp\BAI-1_LOC_SO_CHAN\BAI-1_LOC_SO_CHAN\bin\Debug\BAI-1_LOC_SO_CHAN.exe
+C:\Users\hungp\baitapcsharp\BAI-1_LOC_SO_CHAN\BAI-1_LOC_SO_CHAN\bin\Debug\BAI-1_LOC_SO_CHAN.pdb
+C:\Users\hungp\baitapcsharp\BAI-1_LOC_SO_CHAN\BAI-1_LOC_SO_CHAN\obj\Debug\BAI-1_LOC_SO_CHAN.csproj.AssemblyReference.cache
+C:\Users\hungp\baitapcsharp\BAI-1_LOC_SO_CHAN\BAI-1_LOC_SO_CHAN\obj\Debug\BAI-1_LOC_SO_CHAN.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\BAI-1_LOC_SO_CHAN\BAI-1_LOC_SO_CHAN\obj\Debug\BAI-1_LOC_SO_CHAN.exe
+C:\Users\hungp\baitapcsharp\BAI-1_LOC_SO_CHAN\BAI-1_LOC_SO_CHAN\obj\Debug\BAI-1_LOC_SO_CHAN.pdb

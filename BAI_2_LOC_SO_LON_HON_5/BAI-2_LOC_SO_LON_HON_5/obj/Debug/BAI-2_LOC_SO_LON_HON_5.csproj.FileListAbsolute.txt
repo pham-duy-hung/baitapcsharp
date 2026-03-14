@@ -1,0 +1,6 @@
+C:\Users\hungp\baitapcsharp\BAI-2_LOC_SO_LON_HON_5\BAI-2_LOC_SO_LON_HON_5\bin\Debug\BAI-2_LOC_SO_LON_HON_5.exe.config
+C:\Users\hungp\baitapcsharp\BAI-2_LOC_SO_LON_HON_5\BAI-2_LOC_SO_LON_HON_5\bin\Debug\BAI-2_LOC_SO_LON_HON_5.exe
+C:\Users\hungp\baitapcsharp\BAI-2_LOC_SO_LON_HON_5\BAI-2_LOC_SO_LON_HON_5\bin\Debug\BAI-2_LOC_SO_LON_HON_5.pdb
+C:\Users\hungp\baitapcsharp\BAI-2_LOC_SO_LON_HON_5\BAI-2_LOC_SO_LON_HON_5\obj\Debug\BAI-2_LOC_SO_LON_HON_5.csproj.CoreCompileInputs.cache
+C:\Users\hungp\baitapcsharp\BAI-2_LOC_SO_LON_HON_5\BAI-2_LOC_SO_LON_HON_5\obj\Debug\BAI-2_LOC_SO_LON_HON_5.exe
+C:\Users\hungp\baitapcsharp\BAI-2_LOC_SO_LON_HON_5\BAI-2_LOC_SO_LON_HON_5\obj\Debug\BAI-2_LOC_SO_LON_HON_5.pdb
